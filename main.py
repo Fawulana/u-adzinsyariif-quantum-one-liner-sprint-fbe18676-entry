@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "I solved your problem in 0.3 seconds, but I can't show you the "
-    "answer \u2014 the moment you look at it, it stops being the answer."
+    "answer \u2014 the moment you look at it, it collapses into a wrong one."
 )
 
 
